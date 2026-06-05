@@ -1,0 +1,80 @@
+{
+  "levels_passed": 9,
+  "total_levels": 10,
+  "mean_tries": 9.5,
+  "marks": 5.2,
+  "marks_out_of": 6.0,
+  "total_runtime_seconds": 39.59,
+  "level_stats": [
+    {
+      "level": 0,
+      "max_tries": 30,
+      "tries": 4,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 1,
+      "max_tries": 28,
+      "tries": 11,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 2,
+      "max_tries": 26,
+      "tries": 11,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 3,
+      "max_tries": 24,
+      "tries": 9,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 4,
+      "max_tries": 22,
+      "tries": 6,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 5,
+      "max_tries": 20,
+      "tries": 9,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 6,
+      "max_tries": 18,
+      "tries": 9,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 7,
+      "max_tries": 16,
+      "tries": 11,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 8,
+      "max_tries": 14,
+      "tries": 12,
+      "passed": true,
+      "captured": false
+    },
+    {
+      "level": 9,
+      "max_tries": 12,
+      "tries": 13,
+      "passed": false,
+      "captured": false
+    }
+  ]
+}
