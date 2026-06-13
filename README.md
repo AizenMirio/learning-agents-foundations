@@ -1,8 +1,11 @@
 # Learning Agents Foundations
 
-This repository contains earlier coursework in reinforcement learning and sequential decision making from IIT Bombay.
+Bandits, MDP generation, and small agent-learning implementations from first
+principles.
 
-It is being published as archived coursework, not as a research project or production-quality RL framework. The goal is simply to preserve a few foundational implementations and experiments in a clean, honest form.
+This repository preserves a few foundational reinforcement-learning and
+sequential-decision-making implementations in a clean, honest form. Originally
+developed as IIT Bombay coursework and later reorganized as an educational repo.
 
 For a breakdown of personal work versus provided coursework context, see [ATTRIBUTION.md](ATTRIBUTION.md).
 
